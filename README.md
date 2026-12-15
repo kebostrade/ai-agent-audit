@@ -12,11 +12,11 @@
 - `thread-copy.txt` — X-тред (7 постів)
 
 ## Що зроблено
-- Лендінг задеплоєний на GitHub Pages
+- Лендінг: https://kebostrade.github.io/ai-agent-audit/ (200)
 - Перевірено: 200 + ціни/контакти в HTML
 
 ## Що потрібно від Діми (10 хв)
-1. Пост у LinkedIn: `linkedin-post.md` (замінити [лендінг] на URL).
+1. Пост у LinkedIn: `linkedin-post.md` (замінити https://kebostrade.github.io/ai-agent-audit/ на URL).
 2. Пост у 1–2 Telegram-канали: `telegram-post.md` (варіант A).
 3. OLX: `olx-kyiv.md` — вставити як є.
 4. X-тред: `thread-copy.txt` — постити по одному, у 7-му — лінк.

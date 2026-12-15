@@ -45,6 +45,6 @@ If your team has a chatbot, RAG or agent in production — DM me and I'll tell y
 
 --- ПОСТ 7 ---
 Full scope + honest list of what this is NOT:
-[social:link]
+https://kebostrade.github.io/ai-agent-audit/
 
 OWASP LLM Top 10 (2025) · MITRE ATLAS

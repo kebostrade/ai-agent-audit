@@ -12,7 +12,7 @@
 
 Фіксовані ціни: $900 / $2,400 / $4,500. Для ринку це дешевше за західні агенції (у них $4,500–12,000 за той самий обсяг).
 
-Лендінг: [лендінг]
+Лендінг: https://kebostrade.github.io/ai-agent-audit/
 Докази: github.com/kebostrade (shield-nhi, intents-guard)
 
 Якщо у вас є чат-бот, RAG или AI-агент — напишіть у ЛС, подивлюсь, де там може боліти.
@@ -27,5 +27,5 @@ Process: 20-min scoping call → written authorisation/RoE → 2–7 days testin
 
 Fixed prices: $900 / $2,400 / $4,500 (Western firms charge $4,500–12,000 for the same scope).
 
-Landing: [link]
+Landing: https://kebostrade.github.io/ai-agent-audit/
 Proof: github.com/kebostrade (shield-nhi, intents-guard)
