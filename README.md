@@ -29,3 +29,6 @@
 
 ## Що зроблено додатково
 - OG/Twitter meta на лендінгу (щоб LinkedIn/X показували заголовок і опис).
+
+- `outreach/first-wave.md` — 5 персоналізованих DM під конкретних людей (CEO OBRIY.ai, CEO Neomi, засновник Marichka AI, hello@lionex.com.ua, засновник Shtat AI)
+- `outreach/tracker.csv` — таблиця статусів (to_send → sent → reply → call → proposal)
