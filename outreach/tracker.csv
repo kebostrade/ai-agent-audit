@@ -4,12 +4,13 @@ Neomi,Dmytro Lylyk,LinkedIn dmytro-lylyk,AI shopping agent на VARUS.UA,аге�
 Marichka AI,Oleksii Bardakov,LinkedIn oleksii-bardakov-ua,AI sales manager; CRM; 5 каналів,RAG+запис у чужу CRM,to_send,,follow-up +4d,HuntBot.ai / Applic
 LEO Chat (LIONEX),,hello@lionex.com.ua,AI-продавець TG/сайт/OLX + Нова Пошта + оплата,оплата й замовлення в чаті,to_send,,follow-up +4d,у листі спитати хто відповідає за агента
 Shtat AI,Георгій Припутень,,AI-працівники: продажі/запис/найм/нерухомість,агенти з даними клієнтів і календарями,to_send,,follow-up +4d,
-Botlex,,,,AI-агент-продавець,backlog,,,https://botlex.com.ua/
+Botlex,Artem Lotariev (Founder & Lead AI Dev),himalayas.app/@artemlotariev,AI-агент-продавець у соцмережах + CRM sync,агент пише/читає CRM,to_send,,follow-up +4d,https://botlex.com.ua/
 Zadarma,,,AI Voice Agent (телефонія),голосовий агент,backlog,,,https://zadarma.com/ua/
-Ringostat,,,голосовий ШІ-агент,голос+CRM,backlog,,,https://ringostat.com/
-NovaPay,,,внутрішній AI-асистент операторів,фінтех+PII,backlog,,,https://novapay.ua/
-NETIS SYSTEMS,,,ШІ-бот техпідтримки на OpenAI,підтримка 24/7,backlog,,,https://netis.ua/
-StabX,,,AI-агент у 5 месенджерах,багато каналів,backlog,,,https://dou.ua/forums/topic/59007/
-AiSDR (Ami),,,AI SDR агент B2B,розсилки від імені клієнта,backlog,,,https://dev.ua/news/ukrainskyi-startap-aisdr-zapustyv-shi-ahenta-ami-1788963426
+Ringostat,Олександр Рубан (CEO),speka/DOU,голосовий ШІ-агент (до 90% дзвінків),голос+CRM,to_send,,follow-up +4d,https://ringostat.com/
+NovaPay,Ігор Приходько (CEO з 11.08.2026),novapay.ua/team,внутрішній AI-асистент операторів КЦ,фінтех+PII,to_send,,follow-up +4d,https://novapay.ua/
+NETIS SYSTEMS,Сергій Гребинський (Head of Sales UA),LinkedIn,ШІ-бот техпідтримки на OpenAI,підтримка 24/7,to_send,,follow-up +4d,https://netis.ua/
+StabX / Academia Tech,Pavel Shpagin (co-founder),LinkedIn,AI-агент у 5 месенджерах (deftech),дефтех — не холодний аутріч,skip,,,https://dou.ua/forums/topic/59007/
+AiSDR / Ami,Maryna Mushtai (Founder #2),LinkedIn,AI SDR агент B2B,розсилки від імені клієнта,to_send,,follow-up +4d,https://dev.ua/news/ukrainskyi-startap-aisdr-zapustyv-shi-ahenta-ami-1788963426
 Concept Agency,,,AI-агенти для магазинів,партнер-агенція,partner_backlog,,,https://conceptua.io/uk/cases/fish-ai-sales-bot/
 EasyTarget,,,автоматизація n8n/Make,партнер-агенція,partner_backlog,,,https://easytarget.com.ua/
+Connecto,Світлана Мусійко / Данило Орлов (засновники),tech.liga.net,платформа для створення ШІ-агентів,подвійний ризик: рушій + клієнти,to_send,,follow-up +4d,https://tech.liga.net/ua/technology/article/chy-potriben-vashomu-biznesu-shi-ahent-use-shcho-tr

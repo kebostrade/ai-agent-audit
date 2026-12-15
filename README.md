@@ -32,3 +32,5 @@
 
 - `outreach/first-wave.md` — 5 персоналізованих DM під конкретних людей (CEO OBRIY.ai, CEO Neomi, засновник Marichka AI, hello@lionex.com.ua, засновник Shtat AI)
 - `outreach/tracker.csv` — таблиця статусів (to_send → sent → reply → call → proposal)
+
+- `outreach/second-wave.md` — 6 DM (Botlex — Artem Lotariev, Ringostat — Олександр Рубан, NovaPay — Ігор Приходько, NETIS — Сергій Гребинський, AiSDR/Ami — Maryna Mushtai, Connecto — Мусійко/Орлов) + 4 партнерські агенції.
