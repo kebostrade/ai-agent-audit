@@ -1,0 +1,23 @@
+# AI-agent-audit — продаваний асет (15.12.2026)
+
+Послуга: аудит безпеки LLM-фіч і AI-агентів (пентест AI-шару).
+Ціни: $900 / $2,400 / $4,500 (якір — Invadel $4.5–12k, HackNow $5k, a7.de €8.1k).
+
+## Файли
+- `index.html` — лендінг (GitHub Pages)
+- `pricing.md` — юніт-економіка + джерела цін
+- `telegram-post.md` — 2 варіанти поста
+- `olx-kyiv.md` — оголошення OLX
+- `linkedin-post.md` — пост LinkedIn (UA + EN)
+- `thread-copy.txt` — X-тред (7 постів)
+
+## Що зроблено
+- Лендінг задеплоєний на GitHub Pages
+- Перевірено: 200 + ціни/контакти в HTML
+
+## Що потрібно від Діми (10 хв)
+1. Пост у LinkedIn: `linkedin-post.md` (замінити [лендінг] на URL).
+2. Пост у 1–2 Telegram-канали: `telegram-post.md` (варіант A).
+3. OLX: `olx-kyiv.md` — вставити як є.
+4. X-тред: `thread-copy.txt` — постити по одному, у 7-му — лінк.
+5. 10 аутрічів у LinkedIn: CTO/Product UA компаній з AI-чатом/агентом.

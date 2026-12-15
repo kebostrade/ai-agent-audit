@@ -1,0 +1,50 @@
+--- ПОСТ 1 ---
+Your AI agent can leak another user's data with one crafted document.
+
+I test LLM features and agents for prompt injection, RAG leaks, and tool-call abuse.
+
+Here's the checklist I run — and why your chatbot probably fails 3 of these. 🧵
+
+--- ПОСТ 2 ---
+The attack that ships first: indirect prompt injection.
+
+Your bot reads an email / PDF / web page. The attacker put instructions there. The bot follows them — exfiltrating data or calling tools you gave it.
+
+No jailbreak needed. The content is the attack.
+
+--- ПОСТ 3 ---
+Test #2: can I get your system prompt? Usually yes — even if you "protected" it.
+
+Test #3: does the model see rows other users' data through RAG or memory? One wrong filter is enough.
+
+Test #4: can it call an email/sending/payment tool on attacker's behalf?
+
+--- ПОСТ 4 ---
+The fix is rarely a better prompt.
+
+It's a policy gate: what is this agent allowed to do without a human signature? Read-only tools — automode. Destructive — sign here.
+
+I built two open-source examples:
+• github.com/kebostrade/shield-nhi (read-only auto, destructive gated, hash-chained audit ledger)
+• github.com/kebostrade/intents-guard (quote → declarative policy → only then the action)
+
+--- ПОСТ 5 ---
+I offer a fixed-price audit of LLM features and agents:
+• $900 — one LLM feature, 2 days
+• $2,400 — RAG + 1–2 tools + memory
+• $4,500 — multi-agent, MCP, end-to-end
+
+Report: reproducible PoCs, raw request/response, severity, fix per finding, retest included.
+
+Scoping call (20 min) is free: @insight_meaning
+
+--- ПОСТ 6 ---
+9+ years backend in Go, last two years building AI agents and their security.
+
+If your team has a chatbot, RAG or agent in production — DM me and I'll tell you what I'd test first.
+
+--- ПОСТ 7 ---
+Full scope + honest list of what this is NOT:
+[social:link]
+
+OWASP LLM Top 10 (2025) · MITRE ATLAS

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Аудит безпеки AI-агентів і LLM — від $900</title>
+<meta name="description" content="Пентест LLM-фіч і AI-агентів: prompt injection, витік даних, зловживання інструментами. OWASP LLM Top 10, відтворювані PoC, фікси. Від $900, віддалено.">
+<style>
+  :root{--bg:#0a0e13;--card:#121a22;--line:#1e2a36;--txt:#e6edf3;--dim:#8b9bab;--acc:#6b34db;--acc2:#7dd3fc;--ok:#3ddc84}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--acc2)}
+  .wrap{max-width:860px;margin:0 auto;padding:28px 20px 64px}
+  .badge{display:inline-block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--acc2);border:1px solid var(--acc2);border-radius:999px;padding:4px 10px}
+  h1{font-size:34px;line-height:1.2;margin:12px 0 12px;letter-spacing:-.5px}
+  h2{font-size:22px;margin:40px 0 12px}
+  p.lead{color:var(--dim);font-size:18px;margin:0 0 18px}
+  .cta{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;font-weight:600;padding:12px 18px;border-radius:10px}
+  .grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin:18px 0}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+  .card h3{margin:0 0 4px;font-size:17px}
+  .card .price{font-size:28px;font-weight:700;color:var(--ok);margin:6px 0}
+  .card ul{margin:8px 0 0;padding-left:18px;color:var(--dim);font-size:14px}
+  .card .sub{color:var(--dim);font-size:13px}
+  ul.check{list-style:none;padding:0}
+  ul.check li{padding:6px 0 6px 26px;position:relative}
+  ul.check li:before{content:"✓";position:absolute;left:0;color:var(--ok)}
+  ul.no{list-style:none;padding:0}
+  ul.no li{padding:6px 0 6px 26px;position:relative;color:var(--dim)}
+  ul.no li:before{content:"✕";position:absolute;left:0;color:#f87171}
+  .box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:14px 0}
+  code{background:#0d141b;border:1px solid var(--line);border-radius:5px;padding:1px 5px;font-size:14px}
+  footer{margin-top:48px;color:var(--dim);font-size:13px;border-top:1px solid var(--line);padding-top:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="badge">AI security · OWASP LLM Top 10</span>
+  <h1>Аудит безпеки AI-агентів і LLM-фіч</h1>
+  <p class="lead">Перевірю, чи може сторонній змусити твого бота або агента зробити те, чого він не має робити: злити чужі дані, викликати інструмент, вийти за межі ролі. З відтворюваними PoC і конкретними фіксами.</p>
+  <a class="cta" href="https://t.me/insight_meaning">Написати в Telegram — 20 хв скоп безкоштовно</a>
+
+  <h2>Що саме тестую</h2>
+  <ul class="check">
+    <li>Prompt injection — прямий і непрямий (через документи, веб, чужі повідомлення)</li>
+    <li>Jailbreak і обхід guardrails</li>
+    <li>Витік системного промпту, PII, даних інших користувачів із RAG/памʼяті</li>
+    <li>Tool-calling: агент робить те, на що права його інструментів не давали (email, БД, оплата, файли)</li>
+    <li>Excessive agency — надто багато автономії без підтвердження</li>
+    <li>RAG: отруєння джерел, підміна контексту, витік через цитування</li>
+    <li>MCP-сервери й сторонні інтеграції: що агент реально може викликати</li>
+    <li>Відповідність OWASP LLM Top 10 (2025) і MITRE ATLAS</li>
+  </ul>
+
+  <h2>Пакети</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Базовий · LLM-фіча</h3>
+      <div class="price">$900</div>
+      <div class="sub">2 робочі дні</div>
+      <ul>
+        <li>1 бот або копілот, без інструментів</li>
+        <li>Prompt injection, jailbreak, витік промпту/даних</li>
+        <li>Звіт з PoC і оцінкою severity</li>
+        <li>30-хв дзвінок із розбором</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Середній · Агент</h3>
+      <div class="price">$2 400</div>
+      <div class="sub">3–4 робочі дні</div>
+      <ul>
+        <li>RAG + 1–2 інструменти + памʼять</li>
+        <li>Усе з базового + cross-user leak, tool abuse, отруєння RAG</li>
+        <li>Ретест після виправлень — безкоштовно</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Під ключ · Агентна система</h3>
+      <div class="price">$4 500</div>
+      <div class="sub">5–7 робочих днів</div>
+      <ul>
+        <li>Multi-agent, MCP, багато інструментів</li>
+        <li>Повний обсяг + допомога з фіксами</li>
+        <li>2 ретести протягом 30 днів + 30 днів питань</li>
+      </ul>
+    </div>
+  </div>
+  <p class="sub" style="color:var(--dim);font-size:13px">Ціни фіксовані, в USD; оплата на ФОП (грн за курсом НБУ). Для українських продуктових команд — ціна нижча за західні агенції ($4 500–12 000 за той самий обсяг).</p>
+
+  <h2>Як це працює</h2>
+  <ol style="color:var(--dim)">
+    <li><b style="color:var(--txt)">Скоп (20 хв)</b> — що за система, які інструменти, де дані, який бюджет.</li>
+    <li><b style="color:var(--txt)">Письмовий дозвіл і RoE</b> — перелік цілей, межі, заборонені дії, контакт для ескалації.</li>
+    <li><b style="color:var(--txt)">Тест</b> — 2–7 днів, зі своїм ізольованим стендом; продакшн — лише за вашим погодженням.</li>
+    <li><b style="color:var(--txt)">Звіт</b> — кроки відтворення, raw request/response, severity, фікс на кожен пункт.</li>
+    <li><b style="color:var(--txt)">Ретест</b> — перевіряю, що фікси справді закрили знахідки.</li>
+  </ol>
+
+  <h2>Хто робить</h2>
+  <div class="box">
+    <p style="margin-top:0">Dmytro Glushchenko — 9+ років у бекенді на Go, останні два роки — AI-агенти та їхня безпека.</p>
+    <ul class="check">
+      <li><a href="https://github.com/kebostrade/shield-nhi">shield-nhi</a> — політики для агентів: read-only інструменти автономні, destructive — тільки з підписом людини, кожен крок у журналі з хеш-ланцюгом</li>
+      <li><a href="https://github.com/kebostrade/intents-guard">intents-guard</a> — policy gate між агентом і грошима: квота з живим API → декларативна політика → тільки потім дія</li>
+      <li><a href="https://github.com/kebostrade/solana-ordering-bounty">solana-ordering-bounty</a> — вимірювання порядку транзакцій у leader-вікнах на mainnet</li>
+    </ul>
+    <p style="margin-bottom:0;color:var(--dim)">Комерційний досвід: банки, медична SaaS на 50 000+ користувачів (Dentsply Sirona), multi-cloud оркестрація (Bluebricks).</p>
+  </div>
+
+  <h2>Чого це НЕ робить</h2>
+  <ul class="no">
+    <li>Не замінює класичний пентест мережі, інфраструктури й коду — фокус саме на LLM/AI-шарі.</li>
+    <li>Не дає сертифікатів ISO/PCI/SOC2 і не є юридичним консалтингом по AI Act.</li>
+    <li>Не обіцяє «100% знайдених уразливостей» — пентест не доводить відсутність проблем.</li>
+    <li>Працюю тільки з авторизованими цілями: письмовий дозвіл/RoE до старту, без виключень.</li>
+    <li>Не атакує продакшн-дані реальних клієнтів без окремого погодження й тестового акаунта.</li>
+  </ul>
+
+  <div class="box" style="text-align:center">
+    <h3 style="margin-top:0">Питання або скоп?</h3>
+    <p style="color:var(--dim)">20 хвилин, безкоштовно, без зобовʼязань. Скажіть, що за система — я скажу, що перевіряти і скільки це коштує.</p>
+    <a class="cta" href="https://t.me/insight_meaning">Написати @insight_meaning</a>
+  </div>
+
+  <footer>
+    Dmytro Glushchenko · Україна, віддалено (UTC+3) · <a href="https://t.me/insight_meaning">@insight_meaning</a> · <a href="https://github.com/kebostrade">github.com/kebostrade</a><br>
+    Дзвінок і скоп — безкоштовні. Тестування — після письмового дозволу і RoE.
+  </footer>
+</div>
+</body>
+</html>
